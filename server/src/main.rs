@@ -95,6 +95,7 @@ async fn handle_client(mut stream: TcpStream) -> std::io::Result<()> {
             },
             Err(e) => {
                 println!("Failed to read from connection: {}", e);
+                return Err(e);
             }
         }
     }

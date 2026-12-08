@@ -34,7 +34,7 @@ fn main() -> io::Result<()> {
     let mut executor = Executor::new();
     let mut handles = Vec::new();
     let start = Instant::now();
-    for i in 0..4000 {
+    for i in 0..200 {
         let handle = executor.spawn(send_data(
             i, i as u16, format!("Hello, server! {}", i)
         ));
